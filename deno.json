@@ -1,0 +1,8 @@
+{
+  "imports": {
+    "oak": "jsr:@oak/oak"
+  },
+  "tasks": {
+    "dev": "deno run --allow-net --watch src/main.ts"
+  }
+}
